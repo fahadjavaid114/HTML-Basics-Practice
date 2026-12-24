@@ -1,10 +1,17 @@
 # HTML Basics Practice
 
+**Live demo:** [https://fahadjavaid114.github.io/HTML-Basics-Practice/](https://fahadjavaid114.github.io/HTML-Basics-Practice/)
+
 Fahad Javaid originally created this project as a Web Technologies course exercise. An HTML fundamentals page demonstrating headings, quotations, lists, visual content, navigation links and example data tables.
 
-**Live demo:** [Open the archived HTML practice site](https://fahadjavaid114.github.io/HTML-Basics-Practice/)
+## Local run setup
 
-## Run locally
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/HTML-Basics-Practice.git
+cd HTML-Basics-Practice
+```
 
 Open `index.html` in a modern browser. No build step is needed for local use.
 
